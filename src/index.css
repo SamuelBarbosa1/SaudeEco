@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color-scheme: light;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #fafafa;
+}
+
+#root {
+  width: 100%;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-ods6 text-white font-medium rounded-lg hover:bg-ods6-dark active:scale-95 transition-all text-sm shadow-sm hover:shadow-md hover:shadow-ods6/20;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-slate-700 font-medium rounded-lg border border-slate-200 hover:border-slate-300 hover:bg-slate-50 active:scale-95 transition-all text-sm shadow-sm hover:shadow;
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 bg-white border border-slate-200 rounded-lg focus:ring-2 focus:ring-ods6/20 focus:border-ods6 outline-none transition-all placeholder:text-slate-400 text-slate-800 text-sm shadow-sm;
+  }
+
+  .card {
+    @apply bg-white border border-slate-100/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
