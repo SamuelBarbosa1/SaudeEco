@@ -67,20 +67,28 @@ function App() {
       </main>
 
       {/* Footer */}
-      <footer className="w-full border-t border-slate-100 py-8 px-6">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-slate-500">
-            <Droplet size={14} className="text-ods6" />
-            <span className="text-sm font-medium text-slate-700">SaúdeEco</span>
-            <span className="text-xs text-slate-400">— ODS 6</span>
+      <footer className="w-full border-t border-slate-100 py-8 px-6 bg-white">
+        <div className="max-w-5xl mx-auto flex flex-col gap-6">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex items-center gap-2 text-slate-500">
+              <Droplet size={14} className="text-ods6" />
+              <span className="text-sm font-medium text-slate-700">SaúdeEco</span>
+              <span className="text-xs text-slate-400">— ODS 6</span>
+            </div>
+
+            <div className="flex items-center gap-1.5 text-slate-400">
+              <ShieldCheck size={13} />
+              <span className="text-xs">Conforme LGPD · Sem cookies de rastreamento</span>
+            </div>
+
+            <p className="text-xs text-slate-400">© 2026 SaúdeEco</p>
           </div>
 
-          <div className="flex items-center gap-1.5 text-slate-400">
-            <ShieldCheck size={13} />
-            <span className="text-xs">Conforme LGPD · Sem cookies de rastreamento</span>
+          <div className="text-center pt-4 border-t border-slate-50">
+            <p className="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">
+              Projeto acadêmico de extensão universitária · Sem fins lucrativos
+            </p>
           </div>
-
-          <p className="text-xs text-slate-400">© 2026 SaúdeEco</p>
         </div>
       </footer>
     </div>
